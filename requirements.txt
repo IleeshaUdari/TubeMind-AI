@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+langchain
+langchain-core
+langchain-community
+langchain-openai
+youtube-transcript-api
+httpx
+requests
+streamlit
+plotly
