@@ -350,4 +350,4 @@ Future upgrades:
 
 # 👨‍💻 Developed By
 
->>> Public Project >>> FastAPI + LangChain + OpenAI + Streamlit Application Built ❤️ by <a href="https://github.com/IleeshaUdari"><strong>M.G.Ileesha Udari Sasmitha</strong></a>
+ FastAPI + LangChain + OpenAI + Streamlit Application Built ❤️ by <a href="https://github.com/IleeshaUdari"><strong>M.G.Ileesha Udari Sasmitha</strong></a>
